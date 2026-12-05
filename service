@@ -121,7 +121,7 @@ class MastodonPost:
             self._log("account is blocked: {}".format(BLOCKED_ACCOUNTS[self.account_name]))
             return True
         if self.account_name.split('@', 1)[1] in BLOCKED_DOMAINS:
-            self._log("account domain is blocked: {}".format(self.account_name.split('@', 1)[1]])
+            self._log("account domain is blocked: {}".format(self.account_name.split('@', 1)[1]))
             return True
         for hashtag in BLOCKED_HASHTAGS:
             if '#{}'.format(hashtag) in self.text:
